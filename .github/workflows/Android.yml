@@ -7,8 +7,8 @@ import android.graphics.Paint
 import android.view.MotionEvent
 import android.view.View
 import kotlin.math.floor
-
-class GameView(context: Context) : View(context) {
+class GameView(context: 
+Context) : View(context) {
     private var stage = 0
     private var level = Levels.all[0]
     private val width0 get() = level[0].length
